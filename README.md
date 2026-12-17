@@ -1,6 +1,6 @@
 # Daangn Used-Car Listings Data
 
-This dataset contains preprocessed used-car listings from Daangn Market, a South Korean consumer-to-consumer marketplace. It accompanies the study *Learning to Combine Target Corrections for Multi-Source Transfer Learning in Data-Scarce Used-Car Price Prediction* by Hyeonsu Kim and Hyeonjun Hwang.
+This dataset contains preprocessed used-car listings from Daangn Market, a South Korean consumer-to-consumer marketplace. It accompanies the study *Learning to Combine Target Corrections for Multi-Source Transfer Learning in Data-Scarce Used-Car Price Prediction*.
 
 The data cover listings posted from March 2022 through May 2026. The collection reference date was May 25, 2026. The study models the last advertised price of listings marked as sold. The status records how the platform labeled the listing, and the price records the advertised amount.
 
